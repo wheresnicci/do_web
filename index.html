@@ -1,23 +1,71 @@
 <!doctype html>
-<html lang="en">
+<html>
   <head>
     <base href="https://digitalopium.host/">
     <meta charset="UTF-8" />
     <meta name="description" content="DIGITAL OPIUM" />
-    <meta name="keywords" content="" />
-    <meta name="viewport" content="width"="device-width,height=device-height, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum scale=1.0"/>
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width"="device-width height=device-height initial-scale=1.0 user-scalable=0 minimum-scale=1.0 maximum scale=1.0"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
+    <link rel="manifest" href="/site.webmanifest"/>
+    <link rel="stylesheet" href="/style.css"/>
     <title>DIGITAL OPIUM LTD</title>
   </head>
   <body>
     <style>
       body {
-        background-color: rgb(12, 12, 11);
+        background-color: #0c0c0b;
         background-repeat: no-repeat;
-        background-size: 100% 2000%;
+        margin: 35px;
+        min-height: 500px;
+      }
+      header {
+        position: static;
+        top: auto;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0px;
+        margin-bottom: 15px;
+      }
+      aside {
+        font-style: italic;
+        width: 20%;
+        text-align: center;       
+        float: right;
+        min-height: 160px;
+      }
+      main {
+        width: 80%;
+        text-align: left;
+        float: left;
+        min-height: 160px;
+        display: grid;
+        justify-content: center;
+        align-items: center;
+      }
+      h1 {
+        color: #dcdcdc;
+        text-align: center;
+      }
+      h3 {
+        color: #dcdcdc;
+        text-align: left;
+      }
+      h4 {
+          color: #dcdcdc;
+          text-align: left;  
+        }
+      p {
+       color: #dcdcdc;
+      }
+      a {
+        color: #ebebeb;
+      }
+      link {
+        color: #ebebeb;
       }
       div {
         box-sizing: border-box;
@@ -26,29 +74,28 @@
         line-height: 12px;
         position: static;
       }
-      .header_page {
-        position: static;
-        top: auto;
-        text-align: center;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        fill: rgba(12, 12, 11);
-        fill-opacity: 0.67;
-        padding: 0px;
-      }
-      .layout_page {
-        
-      }
       .ascii-art {
-        font-family: 'Times New Roman', Times, serif;
+        font-family: 'Times New Roman', serif;
         text-align: left;
         white-space: pre;
-        color: rgb(220, 220, 220);
+        color: #dcdcdc;
+      }
+      .p_nav {
+        text-align: left;
+        white-space: pre;
+      }
+      .p_footer {
+        color: #ebebeb8c;
+        text-align: right;
+        padding: 5px;
+        clear: both;
+        position: relative;
+        height: 25px;
+        margin-top: -200px;
       }
     </style>
-    <div class="header_page">
-        <header class="ascii-art">
+    <header>
+        <div class="ascii-art">
                                       #/"                         _,,,,,,,_____,,,,,,,,,,,,,_                              ##'          __.,,--====--,,_,,---•**^^
                                  //#''               .-•#//~*'   .,--#=*"""        _-x;\-                       ##"       _-=#*""  __-=#=\6                       
                              /' /#'          .-•#//"       .-~##"        #,\.    ,-#/"   .\#,              .-###'     _-=#/"   _,,--**           |\'              
@@ -60,8 +107,20 @@
                /#    _-#~'         \\_/#"         ,-#//"'          _dO*                 /•=*       //        _#x.,___##*'                                         
             /#/_-" //         _-"/x\.__-••/""    \..,,..----'"'                      •"                \...--•*                                                   
         -#*'         ^-----*                                                                                                                                      
-        </header>
-    </div>
-
+        </div>
+    </header>
+    <aside>
+      <p class="p_nav"><a href="/photos.html">> photo gallery</a></p>
+      <p class="p_nav"><a href="https://www.cara.app/1609160">> art dump</a></p>
+      <p class="p_nav"><a href="/translations.html">> translations</a></p>
+      <p class="p_nav"><a href="https://t.me/I609I60">> blog</a></p>
+      <p class="p_nav"><a href="/contact-information.html">> contact</a></p>
+    </aside>
+    <main>
+      <p align="center"><img src="assets/IMG_3742.PNG" alt="пожалуйста помолитесь за мою душу..."></p>
+    </main>
+    <footer>
+      <p class="p_footer">SINCE 2025</p>
+    </footer>
   </body>
 </html>
